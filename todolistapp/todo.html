@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css"
+        integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+        <link rel="stylesheet" href="style.css">
+    <title>To Do App</title>
+</head>
+
+<body>
+    <div class="container">
+        <div class="todo-app">
+            <h1>TO-DO App</h1>
+            <div class="statcontainer">
+                <div class="details">
+                    <h3>Keep it Up!</h3>
+                    <div id="progressbar">
+                        <div id="progress"></div>
+                    </div>
+                </div>
+                <div class="statsnumber">
+                    <p id="numbers">0 / 0</p>
+                </div>
+            </div>
+            <form class="input-area">
+                <input id="input" type="text" placeholder="Add a new Task...">
+                <button type="submit" id="addtask-btn"><i class="fa-solid fa-plus"></i></button>
+            </form>
+            <div class="todo-container">
+                <ul id="tasklists"></ul>
+                <img src="assets/undraw_to-do-list_o3jf.svg" alt="empty" class="empty-image" >
+            </div>
+        </div>
+    </div>
+</body>
+<script src="script.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/@tsparticles/confetti@3.0.3/tsparticles.confetti.bundle.min.js"></script>
+</html>

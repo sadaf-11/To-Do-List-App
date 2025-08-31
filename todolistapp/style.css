@@ -1,0 +1,237 @@
+@import url('https://fonts.googleapis.com/css2?family=Jost:ital,wght@0,100..900;1,100..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto+Condensed:ital,wght@0,100..900;1,100..900&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background: linear-gradient(135deg, #74ebd5 0%, #9face6 100%);
+    font-family: 'Poppins', sans-serif;
+}
+
+.container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    height: 100%;
+    padding: 0 20px;
+}
+
+.todo-app {
+    width: 100%;
+    max-width: 420px;
+    padding: 2rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    gap: 30px;
+    color: #333;
+    border-radius: 20px;
+    background: rgba(255, 255, 255, 0.25);
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.2);
+    border: none;
+    backdrop-filter: blur(12px);
+}
+
+.todo-app h1 {
+    font-size: 2rem;
+    font-weight: 600;
+    color: #2c3e50;
+}
+
+.input-area {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+}
+
+.input-area input {
+    flex: 1;
+    padding: 10px 17px;
+    font-size: 1rem;
+    border: none;
+    outline: none;
+    border-radius: 22px;
+    background: rgba(255, 255, 255, 0.8);
+    color: #333;
+}
+
+.input-area input::placeholder {
+    color: #777;
+}
+
+.input-area button {
+    margin-left: 10px;
+    padding: 10px;
+    border-radius: 50%;
+    color: white;
+    font-size: 1.2rem;
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    border: none;
+    cursor: pointer;
+    transition: transform 0.2s ease;
+}
+
+.input-area button:hover {
+    transform: scale(1.1);
+}
+
+.todo-container {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#tasklists {
+    width: 100%;
+}
+
+#tasklists li {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: rgba(255, 255, 255, 0.7);
+    border-radius: 25px;
+    padding: 10px 15px;
+    margin-bottom: 12px;
+    font-size: 18px;
+    color: #2c3e50;
+    transition: all 0.2s ease;
+}
+
+#tasklists li:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+#tasklists li .checkbox {
+    min-width: 20px;
+    height: 20px;
+    border: 2px solid #764ba2;
+    border-radius: 50%;
+    appearance: none;
+    background: transparent;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+#tasklists li .checkbox:checked {
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    transform: scale(1.1);
+}
+
+#tasklists li .checkbox:checked::before {
+    content: '✔';
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 0.8rem;
+}
+
+#tasklists li span {
+    flex: 1;
+    margin-left: 10px;
+    word-wrap: break-word;
+}
+
+.taskbttns {
+    display: flex;
+    gap: 10px;
+}
+
+.taskbttns button {
+    background: #667eea;
+    border: none;
+    border-radius: 50%;
+    width: 28px;
+    height: 28px;
+    color: white;
+    font-size: 0.8rem;
+    cursor: pointer;
+    transition: transform 0.2s ease;
+}
+
+.taskbttns button:hover {
+    transform: scale(1.2);
+}
+
+.taskbttns .editbtn {
+    background: #4facfe;
+}
+
+.taskbttns .deletebtn {
+    background: #f093fb;
+}
+
+#tasklists li.completed span {
+    text-decoration: line-through;
+    color: #888;
+}
+
+.statcontainer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 20px;
+    gap: 20px;
+    width: 100%;
+    border-radius: 12px;
+    background: rgba(255, 255, 255, 0.3);
+    box-shadow: inset 0 0 10px rgba(0, 0, 0, 0.05);
+}
+.details {
+    flex: 1;
+}
+.details h3 {
+    color: #2c3e50;
+}
+
+#progressbar {
+    width: 100%;
+    height: 8px;
+    margin-top: 12px;
+    background-color: #ddd;
+    border-radius: 20px;
+}
+
+#progress {
+    width: 0%;
+    height: 100%;
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    border-radius: 20px;
+    transition: width 0.3s ease;
+}
+
+#numbers {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 50%;
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    width: 70px;
+    height: 70px;
+    font-weight: bold;
+    font-size: 1.3rem;
+    color: white;
+}
+
+.empty-image {
+  display: block;
+  max-width: 220px;   
+  width: 70%;
+  margin: 20px auto;
+  opacity: 0.8;
+}
+
+
